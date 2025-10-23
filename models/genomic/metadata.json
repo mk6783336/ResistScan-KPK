@@ -1,0 +1,10 @@
+{
+  "num_sequences": 1570,
+  "classes": [
+    "klebsiella_resistant",
+    "salmonella_resistant",
+    "ecoli_resistant"
+  ],
+  "test_accuracy": 0.9044585824012756,
+  "kmer_size": 6
+}

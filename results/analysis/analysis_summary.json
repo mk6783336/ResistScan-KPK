@@ -1,0 +1,30 @@
+{
+  "total_genomes": 1,
+  "total_genes": 17,
+  "species_distribution": {
+    "E. coli": 17
+  },
+  "top_10_genes": {
+    "blaADC-91": 1,
+    "tet(39)": 1,
+    "ant(3'')-IIa": 1,
+    "abaF": 1,
+    "blaOXA-68": 1,
+    "aph(3')-VI": 1,
+    "amvA": 1,
+    "nreB": 1,
+    "blaTEM-1": 1,
+    "cxpE": 1
+  },
+  "resistance_classes": {
+    "AMINOGLYCOSIDE": 6,
+    "BETA-LACTAM": 4,
+    "PHENICOL": 1,
+    "QUATERNARY AMMONIUM": 1,
+    "SULFONAMIDE": 1,
+    "TETRACYCLINE": 1,
+    "NICKEL": 1,
+    "EFFLUX": 1,
+    "FOSFOMYCIN": 1
+  }
+}

@@ -1,0 +1,84 @@
+organism,antibiotic,year,site,resistance_percent,n_isolates_min,sample_type,data_source,page_table_ref
+Acinetobacter baumannii,imipenem,2003,Lahore,80,10,"blood, stool, urine, tracheal aspirate, sputum, wound",hospital inpatient,App-1
+Acinetobacter baumannii,imipenem,2006,Lahore,75,11,"blood, stool, urine, tracheal aspirate, sputum, wound",hospital inpatient,App-1
+Acinetobacter baumannii,imipenem,2007-2008,Karachi,97,50,"tracheal aspirate, BAL, CVL, wound swabs, urine",hospital inpatient,App-1
+Acinetobacter baumannii,imipenem,2010-2011,"Islamabad, Lahore",96,26,multiple sites,hospital inpatient,App-1
+Acinetobacter baumannii,imipenem,2013,Karachi,90,53,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,imipenem,2014,Karachi,87,50,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,imipenem,2015,Karachi,41,41,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,amikacin,2013,Karachi,39,53,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,amikacin,2014,Karachi,50,50,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,amikacin,2015,Karachi,24,41,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,colistin,2013,Karachi,0,53,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,colistin,2014,Karachi,NR,50,tracheal aspirate,hospital inpatient,App-2
+Acinetobacter baumannii,colistin,2015,Karachi,NR,41,tracheal aspirate,hospital inpatient,App-2
+Escherichia coli,ceftriaxone,2007-2008,Lahore,72,53,tracheal aspirate & urine,hospital inpatient,App-1
+Escherichia coli,ciprofloxacin,2007-2008,Lahore,76,53,tracheal aspirate & urine,hospital inpatient,App-1
+Escherichia coli,imipenem,2007-2008,Lahore,15,53,tracheal aspirate & urine,hospital inpatient,App-1
+Escherichia coli,ceftriaxone,2008,"Lahore, Hyderabad",71,68,post-operative wound,hospital inpatient,App-1
+Escherichia coli,ciprofloxacin,2008,"Lahore, Hyderabad",50,68,post-operative wound,hospital inpatient,App-1
+Escherichia coli,imipenem,2008,"Lahore, Hyderabad",0,68,post-operative wound,hospital inpatient,App-1
+Escherichia coli,ampicillin,2013,Karachi,94,73,urine & blood,hospital inpatient,App-2
+Escherichia coli,ciprofloxacin,2013,Karachi,78,73,urine & blood,hospital inpatient,App-2
+Escherichia coli,ceftriaxone,2013,Karachi,72,73,urine & blood,hospital inpatient,App-2
+Escherichia coli,co-trimoxazole,2013,Karachi,81,73,urine & blood,hospital inpatient,App-2
+Escherichia coli,imipenem,2013,Karachi,3,73,urine & blood,hospital inpatient,App-2
+Escherichia coli,ampicillin,2014,Karachi,88,74,urine & blood,hospital inpatient,App-2
+Escherichia coli,ciprofloxacin,2014,Karachi,74,74,urine & blood,hospital inpatient,App-2
+Escherichia coli,ceftriaxone,2014,Karachi,74,74,urine & blood,hospital inpatient,App-2
+Escherichia coli,co-trimoxazole,2014,Karachi,88,74,urine & blood,hospital inpatient,App-2
+Escherichia coli,imipenem,2014,Karachi,5,74,urine & blood,hospital inpatient,App-2
+Escherichia coli,ampicillin,2015,Karachi,70,70,urine & blood,hospital inpatient,App-2
+Escherichia coli,ciprofloxacin,2015,Karachi,68,70,urine & blood,hospital inpatient,App-2
+Escherichia coli,ceftriaxone,2015,Karachi,68,70,urine & blood,hospital inpatient,App-2
+Escherichia coli,co-trimoxazole,2015,Karachi,70,70,urine & blood,hospital inpatient,App-2
+Escherichia coli,imipenem,2015,Karachi,6,70,urine & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,ceftriaxone,2007-2008,Lahore,61,61,blood cultures,hospital inpatient,App-1
+Klebsiella pneumoniae,ciprofloxacin,2007-2008,Lahore,49,61,blood cultures,hospital inpatient,App-1
+Klebsiella pneumoniae,co-trimoxazole,2007-2008,Lahore,84,61,blood cultures,hospital inpatient,App-1
+Klebsiella pneumoniae,imipenem,2007-2008,Lahore,0,61,blood cultures,hospital inpatient,App-1
+Klebsiella pneumoniae,ceftriaxone,2008,"Lahore, Hyderabad",61,23,post-operative wound,hospital inpatient,App-1
+Klebsiella pneumoniae,ciprofloxacin,2008,"Lahore, Hyderabad",44,23,post-operative wound,hospital inpatient,App-1
+Klebsiella pneumoniae,co-trimoxazole,2008,"Lahore, Hyderabad",89,23,post-operative wound,hospital inpatient,App-1
+Klebsiella pneumoniae,imipenem,2008,"Lahore, Hyderabad",0,23,post-operative wound,hospital inpatient,App-1
+Klebsiella pneumoniae,ceftriaxone,2013,Karachi,58,29,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,ciprofloxacin,2013,Karachi,59,29,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,co-trimoxazole,2013,Karachi,60,29,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,imipenem,2013,Karachi,18,29,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,ceftriaxone,2014,Karachi,52,22,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,ciprofloxacin,2014,Karachi,35,22,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,co-trimoxazole,2014,Karachi,60,22,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,imipenem,2014,Karachi,22,22,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,ceftriaxone,2015,Karachi,53,53,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,ciprofloxacin,2015,Karachi,50,53,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,co-trimoxazole,2015,Karachi,53,53,respiratory & blood,hospital inpatient,App-2
+Klebsiella pneumoniae,imipenem,2015,Karachi,21,53,respiratory & blood,hospital inpatient,App-2
+Salmonella Typhi/Paratyphi,ciprofloxacin,2009,country-wide,79,4323,blood,lab-based surveillance,App-1
+Salmonella Typhi/Paratyphi,ciprofloxacin,2010,country-wide,88,4323,blood,lab-based surveillance,App-1
+Salmonella Typhi/Paratyphi,ciprofloxacin,2011,country-wide,93,4323,blood,lab-based surveillance,App-1
+Salmonella Typhi/Paratyphi,ciprofloxacin,2013,Karachi,92,NR,blood,hospital inpatient,App-2
+Salmonella Typhi/Paratyphi,ciprofloxacin,2014,Karachi,91,NR,blood,hospital inpatient,App-2
+Salmonella Typhi/Paratyphi,ciprofloxacin,2015,Karachi,90,NR,blood,hospital inpatient,App-2
+Salmonella Typhi/Paratyphi,ceftriaxone,2013-2015,Karachi,0,NR,blood,hospital inpatient,App-2
+Neisseria gonorrhoeae,ciprofloxacin,2013,Karachi,100,NR,urethral/cervical,lab-based,App-2
+Neisseria gonorrhoeae,ciprofloxacin,2014,Karachi,96,NR,urethral/cervical,lab-based,App-2
+Neisseria gonorrhoeae,ciprofloxacin,2015,Karachi,95,NR,urethral/cervical,lab-based,App-2
+Neisseria gonorrhoeae,ceftriaxone,2013-2015,Karachi,0,NR,urethral/cervical,lab-based,App-2
+Staphylococcus aureus,oxacillin/cloxacillin,2013,Karachi,55,58,all sites,hospital inpatient,App-2
+Staphylococcus aureus,oxacillin/cloxacillin,2014,Karachi,59,59,all sites,hospital inpatient,App-2
+Staphylococcus aureus,oxacillin/cloxacillin,2015,Karachi,55,55,all sites,hospital inpatient,App-2
+Staphylococcus aureus,clindamycin,2013,Karachi,23,58,all sites,hospital inpatient,App-2
+Staphylococcus aureus,clindamycin,2014,Karachi,20,59,all sites,hospital inpatient,App-2
+Staphylococcus aureus,clindamycin,2015,Karachi,20,55,all sites,hospital inpatient,App-2
+Staphylococcus aureus,vancomycin,2013-2015,Karachi,0,172,all sites,hospital inpatient,App-2
+Enterococcus spp.,vancomycin,2013,Karachi,8,NR,blood,hospital inpatient,App-2
+Enterococcus spp.,vancomycin,2014,Karachi,15,NR,blood,hospital inpatient,App-2
+Enterococcus spp.,vancomycin,2015,Karachi,12,NR,blood,hospital inpatient,App-2
+Enterococcus spp.,ampicillin,2013,Karachi,39,NR,blood,hospital inpatient,App-2
+Enterococcus spp.,ampicillin,2014,Karachi,32,NR,blood,hospital inpatient,App-2
+Enterococcus spp.,ampicillin,2015,Karachi,27,NR,blood,hospital inpatient,App-2
+Streptococcus pneumoniae,penicillin,2013,Karachi,10,NR,respiratory,lab-based,App-2
+Streptococcus pneumoniae,penicillin,2014,Karachi,9,NR,respiratory,lab-based,App-2
+Streptococcus pneumoniae,co-trimoxazole,2013,Karachi,80,NR,respiratory,lab-based,App-2
+Streptococcus pneumoniae,co-trimoxazole,2014,Karachi,77,NR,respiratory,lab-based,App-2
+Streptococcus pneumoniae,co-trimoxazole,2015,Karachi,75,NR,respiratory,lab-based,App-2

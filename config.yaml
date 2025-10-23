@@ -1,0 +1,51 @@
+# ResistScan-KPK Configuration
+
+project:
+  name: "ResistScan-KPK"
+  version: "1.0.0"
+  description: "AI-Powered Antibiotic Resistance Prediction for KPK"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "models"
+  results: "results"
+  logs: "logs"
+
+data:
+  clinical_csvs:
+    - "data/raw/clinical_csvs/amr_data.csv"
+    - "data/raw/clinical_csvs/data2.csv"
+    - "data/raw/clinical_csvs/data_main.csv"
+  test_size: 0.2
+  random_state: 42
+
+models:
+  clinical:
+    algorithm: "xgboost"
+    params:
+      max_depth: 6
+      learning_rate: 0.1
+      n_estimators: 100
+  genomic:
+    algorithm: "cnn"
+    kmer_size: 5
+    embedding_dim: 128
+  ensemble:
+    method: "weighted_average"
+    weights: [0.6, 0.4]  # clinical, genomic
+
+training:
+  epochs: 50
+  batch_size: 32
+  early_stopping: true
+  patience: 10
+
+explainability:
+  use_shap: true
+  use_lime: true
+  
+dashboard:
+  host: "0.0.0.0"
+  port: 8501
+  theme: "light"

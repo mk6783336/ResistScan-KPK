@@ -1,0 +1,9 @@
+{
+  "k": 6,
+  "vocab_size": 4096,
+  "classes": [
+    "multidrug_resistant"
+  ],
+  "test_accuracy": 0.0,
+  "num_genomes": 1570
+}

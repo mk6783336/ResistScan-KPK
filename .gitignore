@@ -1,0 +1,48 @@
+# Data
+data/raw/*.csv
+data/raw/genomes/*.fasta
+data/processed/
+data/external/
+
+# Models
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (optional - keep if you want to commit)
+# results/figures/
+# results/predictions/

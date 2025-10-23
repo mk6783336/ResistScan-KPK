@@ -1,0 +1,256 @@
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Overall,cefotaxime,91,32,,,wastewater
+Overall,ciprofloxacin,75,32,,,wastewater
+Overall,imipenem,62.5,32,,,wastewater
+Overall,gentamicin,31,32,,,wastewater
+Escherichia coli,cephalosporins,100,18,,,wastewater
+Escherichia coli,carbapenems,72,18,,,wastewater
+Escherichia coli,trimethoprim-sulfamethoxazole,72.2,18,,,wastewater
+Escherichia coli,gentamicin,72.2,18,,,wastewater
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Klebsiella pneumoniae,amoxicillin-clavulanic acid,75.8,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,ciprofloxacin,71.9,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,nalidixic acid,68.8,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,65.6,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,doxycycline,62.5,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,amikacin,18.0,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,gentamicin,28.1,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,nitrofurantoin,18.7,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,fosfomycin,14.1,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,cefotaxime,,91,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,ceftriaxone,,91,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,imipenem,12.5,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,meropenem,12.5,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,colistin,0,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,tigecycline,0,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,amoxicillin-clavulanic acid,,37,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,cefotaxime,,37,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,ceftriaxone,,37,2023-2024,Faisalabad/Lahore,urine
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Escherichia coli,ciprofloxacin,>50,,2017-2019,,urine
+Escherichia coli,ceftriaxone,>50,,2017-2019,,urine
+Escherichia coli,trimethoprim-sulfamethoxazole,>50,,2017-2019,,urine
+Escherichia coli,amoxicillin-clavulanic acid,>75,,2017-2018,,urine
+Neisseria gonorrhoeae,ciprofloxacin,>90,,2017-2019,,genital
+Escherichia coli,ampicillin,97.45,,2021,,livestock feces
+Escherichia coli,colistin,80.10,,2021,,livestock feces
+Escherichia coli,tetracycline,68.88,,2021,,livestock feces
+Escherichia coli,nalidixic acid,57.14,,2021,,livestock feces
+Escherichia coli,gentamicin,38.27,,2021,,livestock feces
+Escherichia coli,azithromycin,38.78,,2021,,livestock feces
+Enterococcus sp,ampicillin,100.00,,2021,,livestock feces
+Enterococcus sp,linezolid,78.30,,2021,,livestock feces
+Enterococcus sp,teicoplanin,71.70,,2021,,livestock feces
+Enterococcus sp,chloramphenicol,61.32,,2021,,livestock feces
+Enterococcus sp,vancomycin,39.62,,2021,,livestock feces
+Enterococcus sp,tetracycline,33.96,,2021,,livestock feces
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Acinetobacter baumannii,amikacin,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,ceftriaxone,100,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,ceftazidime,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,cefepime,63.3,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,ciprofloxacin,100,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,co-trimoxazole,100,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,gentamicin,40,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,imipenem,22.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,meropenem,21.1,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,piperacillin-tazobactam,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,tigecycline,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,tetracycline,63.3,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,colistin,0,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,polymixin-B,0,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,tobramycin,0,90,2017-2019,Lahore,surgical ICU specimens
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Salmonella Typhi,ciprofloxacin,91.8,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,trimethoprim-sulfamethoxazole,86.1,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,doxycycline,79.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,ampicillin,78.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,chloramphenicol,76.4,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,ceftriaxone,46.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,cefotaxime,46.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,imipenem,0,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,meropenem,0,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,azithromycin,0,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,ceftriaxone,72.9,70,2022-2023,Kasur,blood
+Salmonella Typhi,cefotaxime,72.9,70,2022-2023,Kasur,blood
+Salmonella Typhi,ceftriaxone,57.3,75,2022-2023,Jhang,blood
+Salmonella Typhi,cefotaxime,57.3,75,2022-2023,Jhang,blood
+Salmonella Typhi,ceftriaxone,40.8,71,2022-2023,Gujrat,blood
+Salmonella Typhi,cefotaxime,40.8,71,2022-2023,Gujrat,blood
+Salmonella Typhi,ceftriaxone,44.6,112,2022-2023,Gujranwala,blood
+Salmonella Typhi,cefotaxime,44.6,112,2022-2023,Gujranwala,blood
+Salmonella Typhi,ceftriaxone,44.2,86,2022-2023,Toba Tek Singh,blood
+Salmonella Typhi,cefotaxime,44.2,86,2022-2023,Toba Tek Singh,blood
+Salmonella Typhi,ceftriaxone,39.2,97,2022-2023,Sialkot,blood
+Salmonella Typhi,cefotaxime,39.2,97,2022-2023,Sialkot,blood
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Human Health Sector,,,2019,,,
+Animal Health Sector,,,2019,,,
+Animal Health Sector,Clopidol,,,2019,Poultry,
+Animal Health Sector,Colistin,,,2019,Poultry/Cattle,
+Animal Health Sector,Diclazuril,,,2019,Poultry/Rabbits,
+Animal Health Sector,Enramycin,,,2019,Poultry/Pigs,
+Animal Health Sector,Florphenicol,,,2019,Cattle,
+Animal Health Sector,Lincomycin,,,2019,Poultry/Pigs,
+Animal Health Sector,Neomycin,,,2019,Poultry/Cattle,
+Animal Health Sector,Salinomycin,,,2019,Chicken/Cattle/Pigs/Rabbit,
+Animal Health Sector,Tiamulin,,,2019,Poultry/Pigs,
+Animal Health Sector,Tilmicosin,,,2019,Cattle/Sheep,
+Animal Health Sector,Tylosin,,,2019,Cattle/Poultry,
+Animal Health Sector,Zinc bacitracin,,,2019,Poultry/Pigs,
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Escherichia coli,ciprofloxacin,>50,,2017-2019,,urine
+Escherichia coli,ceftriaxone,>50,,2017-2019,,urine
+Escherichia coli,trimethoprim-sulfamethoxazole,>50,,2017-2019,,urine
+Escherichia coli,amoxicillin-clavulanic acid,>75,,2017-2018,,urine
+Neisseria gonorrhoeae,ciprofloxacin,>90,,2017-2019,,genital
+Escherichia coli,ampicillin,97.45,,2021,,livestock feces
+Escherichia coli,colistin,80.10,,2021,,livestock feces
+Escherichia coli,tetracycline,68.88,,2021,,livestock feces
+Escherichia coli,nalidixic acid,57.14,,2021,,livestock feces
+Escherichia coli,gentamicin,38.27,,2021,,livestock feces
+Escherichia coli,azithromycin,38.78,,2021,,livestock feces
+Enterococcus sp,ampicillin,100.00,,2021,,livestock feces
+Enterococcus sp,linezolid,78.30,,2021,,livestock feces
+Enterococcus sp,teicoplanin,71.70,,2021,,livestock feces
+Enterococcus sp,chloramphenicol,61.32,,2021,,livestock feces
+Enterococcus sp,vancomycin,39.62,,2021,,livestock feces
+Enterococcus sp,tetracycline,33.96,,2021,,livestock feces
+Salmonella Typhi,ciprofloxacin,91.8,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,trimethoprim-sulfamethoxazole,86.1,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,doxycycline,79.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,ampicillin,78.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,chloramphenicol,76.4,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,ceftriaxone,46.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,cefotaxime,46.5,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,imipenem,0,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,meropenem,0,1346,2022-2023,Punjab province,blood
+Salmonella Typhi,azithromycin,0,1346,2022-2023,Punjab province,blood
+Acinetobacter baumannii,amikacin,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,ceftriaxone,100,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,ceftazidime,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,cefepime,63.3,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,ciprofloxacin,100,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,co-trimoxazole,100,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,gentamicin,40,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,imipenem,22.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,meropenem,21.1,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,piperacillin-tazobactam,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,tigecycline,27.2,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,tetracycline,63.3,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,colistin,0,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,polymixin-B,0,90,2017-2019,Lahore,surgical ICU specimens
+Acinetobacter baumannii,tobramycin,0,90,2017-2019,Lahore,surgical ICU specimens
+Klebsiella pneumoniae,amoxicillin-clavulanic acid,75.8,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,ciprofloxacin,71.9,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,nalidixic acid,68.8,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,65.6,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,doxycycline,62.5,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,amikacin,18.0,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,gentamicin,28.1,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,nitrofurantoin,18.7,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,fosfomycin,14.1,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,cefotaxime,,91,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,ceftriaxone,,91,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,imipenem,12.5,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,meropenem,12.5,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,colistin,0,128,2023-2024,Faisalabad/Lahore,urine
+Klebsiella pneumoniae,tigecycline,0,128,2023-2024,Faisalabad/Lahore,urine
+Overall,cefotaxime,91,32,,,wastewater
+Overall,ciprofloxacin,75,32,,,wastewater
+Overall,imipenem,62.5,32,,,wastewater
+Overall,gentamicin,31,32,,,wastewater
+Escherichia coli,cephalosporins,100,18,,,wastewater
+Escherichia coli,carbapenems,72,18,,,wastewater
+Escherichia coli,trimethoprim-sulfamethoxazole,72.2,18,,,wastewater
+Escherichia coli,gentamicin,72.2,18,,,wastewater
+species,antibiotic,resistance_percent,sample_size,year,city,specimen_source
+Escherichia coli,colistin,4.2,240,2019-2020,Faisalabad,urine/pus
+Escherichia coli,fluoroquinolones,100,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,tetracyclines,100,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,trimethoprim,80,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,penicillins,40-100,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,cephalosporins,10-60,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,amoxiclav,20,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,aminoglycosides,20,10,2019-2020,Faisalabad,urine/pus
+Escherichia coli,carbapenems,0,10,2019-2020,Faisalabad,urine/pus
+Species,Antibiotics,Resistance %,Sample Size,Year,City,Specimen Source
+Enterobacter spp.,Beta-Lactam antibiotics,,,2005,Karachi,
+E. coli,Beta-Lactam antibiotics,,,2005,Karachi,
+K. pneumoniae,Beta-Lactam antibiotics,,,2005,Karachi,
+S. aureus,Ceftriaxone,,,2009,Karachi,Pus from discharging ears
+Pseudomonas aeruginosa,Ceftriaxone,,,2009,Karachi,Pus from discharging ears
+E. Coli,Beta-Lactam antibiotics,,,2010,"Pakistan, India, UK",Blood
+Klebsiella,Beta-Lactam antibiotics,,,2010,"Pakistan, India, UK",Blood
+Pneumonia,Beta-Lactam antibiotics,,,2010,"Pakistan, India, UK",Blood
+S. Typhi,Quinolones,,,2008,Karachi,Blood
+S. Paratyphi,Quinolones,,,2008,Karachi,Blood
+S. Typhi,Fluroquinolones,,,2008,Karachi,Blood
+S. Paratyphi,Fluroquinolones,,,2008,Karachi,Blood
+Pseudomonas aeruginosa,Cefoperazone,16.9%,,2017,Peshawar,Sputum
+Staph. Aureus,Oxacillin,,,2009,Lahore,Blood
+Klebsiella Spp.,3rd generation Cephalosporins,,,2009,Lahore,Blood
+E. coli,3rd generation Cephalosporins,,,2009,Lahore,Blood
+Pseudomonas Spp.,Carbapenems,,,2009,Lahore,Blood
+Acinetobacter Spp.,Carbapenems,,,2009,Lahore,Blood
+S. Typhi,Ampicillin,,,2019,Karachi,Blood
+S. Paratyphi,Ampicillin,,,2019,Karachi,Blood
+S. Typhi,Chloramphenicol,,,2019,Karachi,Blood
+S. Paratyphi,Chloramphenicol,,,2019,Karachi,Blood
+S. Typhi,Ciprofloxacin,,,2019,Karachi,Blood
+S. Paratyphi,Ciprofloxacin,,,2019,Karachi,Blood
+MRSA,Methicillin,,,2004,Lahore,Nasal swab
+P. falciparium,Chlorquine,,,2011,Karachi,Blood
+P. falciparium,Sulfadoxine-pyrimethamine,,,2011,Karachi,Blood
+MRSA,Piperacillin/tazobactam,,,2016,Peshawar,Blood
+cephalosporinase producing E.coli,Piperacillin/tazobactam,,,2016,Peshawar,Blood
+MRSA,Ceftoxime,,,2016,Peshawar,Blood
+cephalosporinase producing E.coli,Ceftoxime,,,2016,Peshawar,Blood
+MRSA,Amoxicillin+clavulanic acid,,,2016,Peshawar,Blood
+cephalosporinase producing E.coli,Amoxicillin+clavulanic acid,,,2016,Peshawar,Blood
+MRSA,Ciprofloxacin,,,2004,Lahore,"Pus, urine, semen, ear & nasal swab, tissue, sputum, fluids, urethral discharge and endotracheal secretion"
+MRSA,Erythromycin,,,2004,Lahore,"Pus, urine, semen, ear & nasal swab, tissue, sputum, fluids, urethral discharge and endotracheal secretion"
+MRSA,Gentamicin,,,2004,Lahore,"Pus, urine, semen, ear & nasal swab, tissue, sputum, fluids, urethral discharge and endotracheal secretion"
+Enterobacteriaceae,Cephalosporins,,,2015,Lahore,Blood
+Staphylococcus,Cephalosporins,,,2015,Lahore,Blood
+Enterobacteriaceae,Carbapenems,,,2015,Lahore,Blood
+Staphylococcus,Carbapenems,,,2015,Lahore,Blood
+S. flexneri,Co-amoxiclav,,,2009,Karachi,Stool
+S. sonnei,Co-amoxiclav,,,2009,Karachi,Stool
+S. dysentriae,Co-amoxiclav,,,2009,Karachi,Stool
+S. flexneri,Ampicillin,,,2009,Karachi,Stool
+S. sonnei,Ampicillin,,,2009,Karachi,Stool
+S. dysentriae,Ampicillin,,,2009,Karachi,Stool
+S. flexneri,Chloramphenicol,,,2009,Karachi,Stool
+S. sonnei,Chloramphenicol,,,2009,Karachi,Stool
+S. dysentriae,Chloramphenicol,,,2009,Karachi,Stool
+MDR-TB,Isoniazid,,,2012,Karachi,Sputum
+MDR-TB,Pyrazinamide,,,2012,Karachi,Sputum
+MDR-TB,Streptomycin,,,2012,Karachi,Sputum
+Species,Antibiotics,Resistance %,Sample Size,Year,City,Specimen Source
+Gallus gallus domesticus,Sulfonamides,,6,2018,Lahore,Chicken feces
+Gallus gallus domesticus,Aminoglycosides,,6,2018,Lahore,Chicken feces
+Gallus gallus domesticus,Tetracyclines,,6,2018,Lahore,Chicken feces
+Gallus gallus domesticus,Macrolide-lincosamide-streptogramin B,,6,2018,Lahore,Chicken feces
+Gallus gallus domesticus,Vancomycin,,6,2018,Lahore,Chicken feces
+Gallus gallus domesticus,Beta-lactams,,6,2018,Lahore,Chicken feces
+Gallus gallus domesticus,Multi-drug resistance,,6,2018,Lahore,Chicken feces
+Species,Antibiotics,Resistance %,Sample Size,Year,City,Specimen Source
+Salmonella spp.,Multiple antibiotics,,,2023,Multiple cities,Community
+Species,Antibiotics,Resistance %,Sample Size,Year,City,Specimen Source
+Cocobacillus (BC1),Ampicillin,Resistant,,2020-2021,Peshawar,Hospital sewage
+Cocobacillus (BC1),Cefixime,Resistant,,2020-2021,Peshawar,Hospital sewage
+Cocobacillus (BC1),Amoxicillin,Intermediate,,2020-2021,Peshawar,Hospital sewage
+Cocobacillus (BC1),Azithromycin,Susceptible,,2020-2021,Peshawar,Hospital sewage
+Cocobacillus (BC1),Kanamycin,Susceptible,,2020-2021,Peshawar,Hospital sewage
+Bacillus spp. (BC2),Ampicillin,Resistant,,2020-2021,Peshawar,Hospital sewage
+Bacillus spp. (BC2),Cefixime,Resistant,,2020-2021,Peshawar,Hospital sewage
+Bacillus spp. (BC2),Kanamycin,Resistant,,2020-2021,Peshawar,Hospital sewage
+Bacillus spp. (BC2),Amoxicillin,Susceptible,,2020-2021,Peshawar,Hospital sewage
+Bacillus spp. (BC2),Azithromycin,Intermediate,,2020-2021,Peshawar,Hospital sewage
+Species,Antibiotics,Resistance %,Sample Size,Year,City,Specimen Source
+Multi-drug resistant Acinetobacter,Beta-lactams,,60,,Pakistan,Gut and oral microbiome
+Multi-drug resistant Pseudomonas aeruginosa,Beta-lactams,,60,,Pakistan,Gut and oral microbiome
+Carbapenem-resistant Enterobacteriaceae,Carbapenems,,60,,Pakistan,Gut and oral microbiome
+Drug-resistant Neisseria gonorrhoeae,Multiple,,60,,Pakistan,Gut and oral microbiome
+Extended spectrum beta-lactamase producing Enterobacteriaceae,Cephalosporins,,60,,Pakistan,Gut and oral microbiome
